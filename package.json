@@ -1,0 +1,20 @@
+{
+  "name": "0045-api-caboxbooking",
+  "version": "0.1.0",
+  "description": "REST API Cabox Booking: reservasi dan manajemen photobox",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mysql2": "^3.27.0",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

@@ -1,0 +1,29 @@
+# 0045_API_CaboxBooking
+
+REST API untuk aplikasi **Cabox Booking** (reservasi dan manajemen photobox), mata kuliah Pengembangan Aplikasi Mobile.
+Stack: Node.js, Express, Sequelize, MySQL/MariaDB (XAMPP).
+
+## Menjalankan
+
+1. Nyalakan MySQL di XAMPP, lalu buat database `cabox_booking`.
+2. Salin `.env.example` menjadi `.env`, lalu sesuaikan isinya.
+3. Instal dan jalankan:
+
+```bash
+npm install
+npm run dev
+```
+
+Cek server: `GET http://localhost:3000/health`.
+Dari emulator Android, alamat laptop adalah `http://10.0.2.2:3000/api/`.
+
+## Status fitur
+
+- [x] Fondasi server, koneksi database, `/health`
+- [ ] Model tabel dan seeding Admin
+- [ ] Autentikasi JWT (register, login, refresh, logout) dan role
+- [ ] Users dan Profil
+- [ ] Paket
+- [ ] Jadwal
+- [ ] Booking
+- [ ] Pembayaran
