@@ -27,7 +27,7 @@ Dari emulator Android, alamat laptop adalah `http://10.0.2.2:3000/api/`.
 - [x] Model lima tabel (users, pakets, jadwals, bookings, pembayarans) dan seeding Admin
 - [x] Autentikasi JWT (register, login, refresh, logout) dan role
 - [x] Users dan Profil
-- [ ] Paket
+- [x] Paket
 - [ ] Jadwal
 - [ ] Booking
 - [ ] Pembayaran

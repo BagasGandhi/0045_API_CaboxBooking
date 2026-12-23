@@ -1,10 +1,13 @@
 require('dotenv').config();
+const path = require('path');
 const express = require('express');
 const { db, connectDB } = require('./models');
 const routes = require('./routes');
 
 const app = express();
 app.use(express.json());
+// Menyajikan file gambar unggahan (foto paket dan bukti bayar)
+app.use('/uploads', express.static(path.join(process.cwd(), 'uploads')));
 
 app.get('/health', async (req, res) => {
   try {
