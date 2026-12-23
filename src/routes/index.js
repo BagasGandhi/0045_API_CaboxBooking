@@ -3,6 +3,7 @@ const authRoutes = require('./auth.routes');
 const profileRoutes = require('./profile.routes');
 const userRoutes = require('./user.routes');
 const paketRoutes = require('./paket.routes');
+const jadwalRoutes = require('./jadwal.routes');
 
 const router = express.Router();
 
@@ -14,6 +15,7 @@ router.use('/auth', authRoutes);
 router.use('/profile', profileRoutes);
 router.use('/users', userRoutes);
 router.use('/pakets', paketRoutes);
-// Route fitur lain (jadwals, bookings, pembayarans) ditambahkan bertahap.
+router.use('/jadwals', jadwalRoutes);
+// Route fitur lain (bookings, pembayarans) ditambahkan bertahap.
 
 module.exports = router;
