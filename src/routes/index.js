@@ -1,5 +1,7 @@
 const express = require('express');
 const authRoutes = require('./auth.routes');
+const profileRoutes = require('./profile.routes');
+const userRoutes = require('./user.routes');
 
 const router = express.Router();
 
@@ -8,6 +10,8 @@ router.get('/', (req, res) => {
 });
 
 router.use('/auth', authRoutes);
-// Route fitur lain (profile, users, pakets, jadwals, bookings, pembayarans) ditambahkan bertahap.
+router.use('/profile', profileRoutes);
+router.use('/users', userRoutes);
+// Route fitur lain (pakets, jadwals, bookings, pembayarans) ditambahkan bertahap.
 
 module.exports = router;
