@@ -5,6 +5,7 @@ const userRoutes = require('./user.routes');
 const paketRoutes = require('./paket.routes');
 const jadwalRoutes = require('./jadwal.routes');
 const bookingRoutes = require('./booking.routes');
+const pembayaranRoutes = require('./pembayaran.routes');
 
 const router = express.Router();
 
@@ -18,6 +19,6 @@ router.use('/users', userRoutes);
 router.use('/pakets', paketRoutes);
 router.use('/jadwals', jadwalRoutes);
 router.use('/bookings', bookingRoutes);
-// Route pembayarans ditambahkan bertahap.
+router.use('/pembayarans', pembayaranRoutes);
 
 module.exports = router;

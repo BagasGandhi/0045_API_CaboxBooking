@@ -30,4 +30,4 @@ Dari emulator Android, alamat laptop adalah `http://10.0.2.2:3000/api/`.
 - [x] Paket
 - [x] Jadwal
 - [x] Booking
-- [ ] Pembayaran
+- [x] Pembayaran
